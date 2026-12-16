@@ -1,0 +1,3 @@
+Cybrey-AC(config)# interface GigabitEthernet 0/1
+Cybrey-AC(config-if-GigabitEthernet 0/1)# nfpp arp-guard policy per-port rate-limit 1000
+Cybrey-AC(config-if-GigabitEthernet 0/1)# nfpp arp-guard policy per-port attack-threshold 2000

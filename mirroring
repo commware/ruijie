@@ -1,0 +1,7 @@
+S2910-24GT4SFP-UP-H#conf
+Enter configuration commands, one per line.  End with CNTL/Z.
+S2910-24GT4SFP-UP-H(config)#monitor session 1 source interface GigabitEthernet 0/1 both    bidirectional traffic
+S2910-24GT4SFP-UP-H(config)#monitor session 1 source interface GigabitEthernet 0/2 rx      traffic entering of this interface
+S2910-24GT4SFP-UP-H(config)#monitor session 1 source interface GigabitEthernet 0/3 tx      traffic going out of this interface
+S2910-24GT4SFP-UP-H(config)#monitor session 1 destination interface GigabitEthernet 0/24 switch    keyword
+S2910-24GT4SFP-UP-H(config)#
